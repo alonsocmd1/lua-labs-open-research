@@ -1,0 +1,21 @@
+{
+  "name": "lua-labs-open-research",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Public Lua Labs bibliography and research-map repository for women's hormonal health.",
+  "scripts": {
+    "validate": "node scripts/validate-reports.mjs",
+    "stats": "node scripts/validate-reports.mjs --stats"
+  },
+  "keywords": [
+    "women-health",
+    "femtech",
+    "hormonal-health",
+    "microbiome",
+    "thyroid",
+    "menopause",
+    "open-research"
+  ],
+  "license": "MIT"
+}

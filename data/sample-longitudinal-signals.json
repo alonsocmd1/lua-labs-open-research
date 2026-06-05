@@ -1,0 +1,37 @@
+{
+  "description": "Synthetic, privacy-safe examples of the signal shape Lua Labs uses. These rows are not user records.",
+  "signals": [
+    {
+      "cohort": "cycle-active-latam",
+      "hormonalStage": "late-luteal",
+      "foodPattern": "low-fiber-ultra-processed-dinner",
+      "symptomCluster": ["bloating", "fatigue", "mood-volatility"],
+      "observedDirection": "worse-next-day",
+      "confidence": 0.72
+    },
+    {
+      "cohort": "perimenopause-latam",
+      "hormonalStage": "irregular-cycle",
+      "foodPattern": "high-resistant-starch-nixtamalized-corn",
+      "symptomCluster": ["sleep-fragmentation", "hot-flashes"],
+      "observedDirection": "mixed",
+      "confidence": 0.58
+    },
+    {
+      "cohort": "possible-pcos-latam",
+      "hormonalStage": "long-cycle",
+      "foodPattern": "high-glycemic-breakfast",
+      "symptomCluster": ["cravings", "acne", "energy-crash"],
+      "observedDirection": "worse-same-day",
+      "confidence": 0.69
+    },
+    {
+      "cohort": "postmenopause-latam",
+      "hormonalStage": "postmenopause",
+      "foodPattern": "fermented-foods-weekly",
+      "symptomCluster": ["brain-fog", "gut-discomfort"],
+      "observedDirection": "better-over-week",
+      "confidence": 0.61
+    }
+  ]
+}

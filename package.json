@@ -3,10 +3,11 @@
   "version": "0.1.0",
   "private": false,
   "type": "module",
-  "description": "Public Lua Labs bibliography and research-map repository for women's hormonal health.",
+  "description": "Open Lua Labs research automation for AI-assisted women's hormonal health literature workflows.",
   "scripts": {
     "validate": "node scripts/validate-reports.mjs",
-    "stats": "node scripts/validate-reports.mjs --stats"
+    "stats": "node scripts/validate-reports.mjs --stats",
+    "demo": "node scripts/run-lua-labs-demo.mjs"
   },
   "keywords": [
     "women-health",
@@ -15,7 +16,10 @@
     "microbiome",
     "thyroid",
     "menopause",
-    "open-research"
+    "open-research",
+    "ai-workflow",
+    "research-automation",
+    "codex"
   ],
   "license": "MIT"
 }
